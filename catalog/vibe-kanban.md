@@ -6,6 +6,11 @@
 
 The maintainers announced it is sunsetting, and the last release dates from April 2026. Don't build a workflow on it.
 
+> [!WARNING]
+> **GHSA-6x2m-grfc-8m6f** (high): update to the fixed version or later.
+> [!WARNING]
+> **GHSA-rrhv-24wq-6q5j** (high): update to the fixed version or later.
+
 ## Scores
 
 | Usefulness | Security | Maturity | Cost |
@@ -30,7 +35,10 @@ Runs a local web server and drives agents on your machine. Builds can include Po
 
 ### Advisories
 
-None published in the GitHub Advisory Database as of the last refresh.
+| Advisory | Severity | Summary | Affected | Fixed in |
+|---|---|---|---|---|
+| [GHSA-6x2m-grfc-8m6f](https://github.com/BloopAI/vibe-kanban/security/advisories/GHSA-6x2m-grfc-8m6f) | ⚠ High | Local API: DNS rebinding lets a web page run commands on the machine _(auto-detected, not reviewed yet)_ | <= 0.1.46 | 0.1.47 |
+| [GHSA-rrhv-24wq-6q5j](https://github.com/BloopAI/vibe-kanban/security/advisories/GHSA-rrhv-24wq-6q5j) | ⚠ High | Relay: unsigned relayed requests could manage paired devices and proxy to other paired hosts _(auto-detected, not reviewed yet)_ | >= 0.1.20, <= 0.1.46 | 0.1.47 |
 
 ## Install
 
@@ -45,7 +53,7 @@ npx vibe-kanban
 - **Category:** CLIs and local services
 - **License:** Apache-2.0
 - **Maintainer:** company
-- **Stars:** 28.4k · last push 2026-09-19 · latest release v0.1.44-20260424091429
+- **Stars:** 28.9k · last push 2026-11-30 · latest release v0.1.47.1795936102
 - **Overlaps with:** claude-squad, opcode - pick one
 - **Tags:** kanban, multi-agent, orchestration
 - **Last reviewed:** 2026-10-21
