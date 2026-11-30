@@ -55,10 +55,10 @@
         "https://ui.shadcn.com"
       ],
       "live": {
-        "stars": 126066,
-        "pushed_at": "2026-10-20",
+        "stars": 129531,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "shadcn@4.22.1"
+        "latest_release": "shadcn@4.23.1"
       },
       "alerts": [],
       "overall": 5
@@ -115,10 +115,10 @@
         "https://github.com/ccusage/ccusage"
       ],
       "live": {
-        "stars": 19101,
-        "pushed_at": "2026-10-21",
+        "stars": 19680,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v20.0.37"
+        "latest_release": "v20.1.2"
       },
       "alerts": [],
       "overall": 4.7
@@ -177,8 +177,8 @@
         "https://motion.dev"
       ],
       "live": {
-        "stars": 34399,
-        "pushed_at": "2026-10-20",
+        "stars": 35877,
+        "pushed_at": "2026-11-30",
         "archived": false,
         "latest_release": null
       },
@@ -240,8 +240,8 @@
         "https://aident.ai/blog/use-claude-code-setup-plugin-safely"
       ],
       "live": {
-        "stars": 43435,
-        "pushed_at": "2026-10-21",
+        "stars": 48773,
+        "pushed_at": "2026-11-30",
         "archived": false,
         "latest_release": null
       },
@@ -302,10 +302,10 @@
         "https://github.com/upstash/context7"
       ],
       "live": {
-        "stars": 63390,
-        "pushed_at": "2026-10-20",
+        "stars": 65693,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "@upstash/context7-mcp@4.4.4"
+        "latest_release": "@upstash/context7-mcp@4.9.1"
       },
       "alerts": [],
       "overall": 4.5
@@ -359,8 +359,8 @@
         "https://magicui.design"
       ],
       "live": {
-        "stars": 22768,
-        "pushed_at": "2026-10-17",
+        "stars": 23705,
+        "pushed_at": "2026-11-30",
         "archived": false,
         "latest_release": null
       },
@@ -421,10 +421,10 @@
         "https://github.com/obra/superpowers"
       ],
       "live": {
-        "stars": 302663,
-        "pushed_at": "2026-10-21",
+        "stars": 330642,
+        "pushed_at": "2026-11-28",
         "archived": false,
-        "latest_release": "v7.0.0"
+        "latest_release": "v7.0.2"
       },
       "alerts": [],
       "overall": 4.5
@@ -480,8 +480,8 @@
         "https://animejs.com"
       ],
       "live": {
-        "stars": 73741,
-        "pushed_at": "2026-08-21",
+        "stars": 75284,
+        "pushed_at": "2026-11-02",
         "archived": false,
         "latest_release": "v4.5.0"
       },
@@ -537,8 +537,8 @@
         "https://kokonutui.com"
       ],
       "live": {
-        "stars": 2185,
-        "pushed_at": "2026-10-21",
+        "stars": 2449,
+        "pushed_at": "2026-11-28",
         "archived": false,
         "latest_release": null
       },
@@ -594,8 +594,8 @@
         "https://reactbits.dev"
       ],
       "live": {
-        "stars": 49812,
-        "pushed_at": "2026-10-19",
+        "stars": 53055,
+        "pushed_at": "2026-11-28",
         "archived": false,
         "latest_release": null
       },
@@ -654,10 +654,10 @@
         "https://github.com/github/spec-kit"
       ],
       "live": {
-        "stars": 142182,
-        "pushed_at": "2026-10-20",
+        "stars": 153114,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v1.2.2"
+        "latest_release": "v1.4.5"
       },
       "alerts": [],
       "overall": 4.3
@@ -723,8 +723,8 @@
         "https://github.com/anthropics/skills"
       ],
       "live": {
-        "stars": 182531,
-        "pushed_at": "2026-10-09",
+        "stars": 202737,
+        "pushed_at": "2026-11-16",
         "archived": false,
         "latest_release": null
       },
@@ -801,10 +801,10 @@
         "https://github.com/github/github-mcp-server"
       ],
       "live": {
-        "stars": 33806,
-        "pushed_at": "2026-10-19",
+        "stars": 34868,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v2.0.2"
+        "latest_release": "v2.3.0"
       },
       "alerts": [
         {
@@ -886,10 +886,10 @@
         "https://www.mindstudio.ai/blog/ponytail-ai-coding-minimalism-plugin"
       ],
       "live": {
-        "stars": 169985,
-        "pushed_at": "2026-10-18",
+        "stars": 202178,
+        "pushed_at": "2026-11-22",
         "archived": false,
-        "latest_release": "v5.3.2"
+        "latest_release": "v5.3.3"
       },
       "alerts": [],
       "overall": 4.2
@@ -948,10 +948,10 @@
         "https://github.com/getsentry/toolkit"
       ],
       "live": {
-        "stars": 936,
-        "pushed_at": "2026-10-21",
+        "stars": 977,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "cli@0.47.0"
+        "latest_release": "http@1.0.0"
       },
       "alerts": [],
       "overall": 4.2
@@ -1013,10 +1013,10 @@
         "https://dev.to/yimtheppariyapol/addy-osmani-agent-skills-review-24-production-skills-726k-stars-22em"
       ],
       "live": {
-        "stars": 109019,
-        "pushed_at": "2026-10-13",
+        "stars": 121577,
+        "pushed_at": "2026-11-24",
         "archived": false,
-        "latest_release": "0.6.13"
+        "latest_release": "0.6.18"
       },
       "alerts": [],
       "overall": 4
@@ -1071,8 +1071,8 @@
         "https://github.com/smtg-ai/claude-squad"
       ],
       "live": {
-        "stars": 8639,
-        "pushed_at": "2026-08-20",
+        "stars": 8891,
+        "pushed_at": "2026-11-13",
         "archived": false,
         "latest_release": "v1.0.20"
       },
@@ -1148,10 +1148,10 @@
         "https://github.com/advisories/GHSA-6fg3-hvw7-2fwq"
       ],
       "live": {
-        "stars": 38445,
-        "pushed_at": "2026-10-19",
+        "stars": 40349,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v0.0.83"
+        "latest_release": "v0.0.86"
       },
       "alerts": [
         {
@@ -1209,8 +1209,8 @@
         "https://github.com/wshobson/agents"
       ],
       "live": {
-        "stars": 41304,
-        "pushed_at": "2026-10-19",
+        "stars": 43085,
+        "pushed_at": "2026-11-30",
         "archived": false,
         "latest_release": null
       },
@@ -1270,8 +1270,8 @@
         "https://claudeskills.info/skills/bklit/bklit-ui/shadcn/"
       ],
       "live": {
-        "stars": 1795,
-        "pushed_at": "2026-10-20",
+        "stars": 2056,
+        "pushed_at": "2026-11-15",
         "archived": false,
         "latest_release": null
       },
@@ -1333,10 +1333,10 @@
         "https://github.com/bmad-code-org/BMAD-METHOD"
       ],
       "live": {
-        "stars": 54389,
-        "pushed_at": "2026-10-20",
+        "stars": 55957,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v6.12.4"
+        "latest_release": "v7.1.0"
       },
       "alerts": [],
       "overall": 3.8
@@ -1391,10 +1391,10 @@
         "https://github.com/sirmalloc/ccstatusline"
       ],
       "live": {
-        "stars": 13355,
-        "pushed_at": "2026-10-19",
+        "stars": 13716,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v2.2.32"
+        "latest_release": "v2.2.34"
       },
       "alerts": [],
       "overall": 3.8
@@ -1504,10 +1504,10 @@
         "https://github.com/yamadashy/repomix/security/advisories"
       ],
       "live": {
-        "stars": 28941,
-        "pushed_at": "2026-10-18",
+        "stars": 29533,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v1.18.1"
+        "latest_release": "v1.19.0"
       },
       "alerts": [
         {
@@ -1579,6 +1579,16 @@
             "url": "https://github.com/advisories/GHSA-3pvj-jv98-qhjq"
           },
           {
+            "id": "GHSA-5hw5-4q87-m6x9",
+            "severity": "moderate",
+            "summary": "MCP roots bypass via extension-rewritten symlink output path",
+            "affected": ">= 1.1.0, <= 1.4.0",
+            "patched": "1.5.0",
+            "published": "2026-10-22",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/security/advisories/GHSA-5hw5-4q87-m6x9",
+            "auto": true
+          },
+          {
             "id": "GHSA-8qf9-62x2-82pp",
             "cve": "CVE-2026-53766",
             "severity": "moderate",
@@ -1587,6 +1597,16 @@
             "patched": "1.1.0",
             "published": "2026-08-17",
             "url": "https://github.com/advisories/GHSA-8qf9-62x2-82pp"
+          },
+          {
+            "id": "GHSA-xfxg-8r4q-wj4v",
+            "severity": "moderate",
+            "summary": "Service-worker initiated fetches bypass chrome-devtools-mcp global URL allowlist/blocklist",
+            "affected": ">=1.2.0, <= 1.4.0",
+            "patched": "1.4.0",
+            "published": "2026-10-22",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/security/advisories/GHSA-xfxg-8r4q-wj4v",
+            "auto": true
           }
         ]
       },
@@ -1598,10 +1618,10 @@
         "https://github.com/ChromeDevTools/chrome-devtools-mcp"
       ],
       "live": {
-        "stars": 53910,
-        "pushed_at": "2026-10-20",
+        "stars": 59943,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "chrome-devtools-mcp-v1.11.0"
+        "latest_release": "chrome-devtools-mcp-v1.14.0"
       },
       "alerts": [],
       "overall": 3.7
@@ -1654,8 +1674,8 @@
         "https://github.com/dagger/container-use"
       ],
       "live": {
-        "stars": 4074,
-        "pushed_at": "2026-09-21",
+        "stars": 4111,
+        "pushed_at": "2026-11-14",
         "archived": false,
         "latest_release": "v0.4.2"
       },
@@ -1714,6 +1734,16 @@
         ],
         "advisories": [
           {
+            "id": "GHSA-g6c9-j4vm-mwq4",
+            "severity": "high",
+            "summary": "Indexing a repository stats UNC paths chosen by the repository (bash `source` lines and a `.git` gitdir), coercing outbound SMB authentication on Windows",
+            "affected": ">= 0.9.50, < 0.9.115",
+            "patched": "0.9.115",
+            "published": "2026-11-23",
+            "url": "https://github.com/Graphify-Labs/graphify/security/advisories/GHSA-g6c9-j4vm-mwq4",
+            "auto": true
+          },
+          {
             "id": "GHSA-pcc4-rvhr-2pr8",
             "severity": "moderate",
             "summary": "Fortran extractor include handling allows arbitrary host-file read and exfiltration when indexing an untrusted repo (the maintainers rate it high).",
@@ -1738,12 +1768,18 @@
         "https://www.augmentcode.com/learn/graphify-knowledge-graph-codebase-skill"
       ],
       "live": {
-        "stars": 130425,
-        "pushed_at": "2026-10-20",
+        "stars": 155385,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v0.9.93"
+        "latest_release": "v0.9.124"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "advisory": "GHSA-g6c9-j4vm-mwq4",
+          "severity": "high",
+          "level": "update-required"
+        }
+      ],
       "overall": 3.7
     },
     {
@@ -1798,10 +1834,10 @@
         "https://github.com/supabase/mcp"
       ],
       "live": {
-        "stars": 2966,
-        "pushed_at": "2026-10-20",
+        "stars": 3030,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "mcp-server-supabase-v0.14.0"
+        "latest_release": "mcp-server-supabase-v0.21.0"
       },
       "alerts": [],
       "overall": 3.7
@@ -1861,10 +1897,10 @@
         "https://scriptxeno.github.io/posts/brag-claude-code-launch-video-skill/"
       ],
       "live": {
-        "stars": 17194,
-        "pushed_at": "2026-10-13",
+        "stars": 23007,
+        "pushed_at": "2026-11-15",
         "archived": false,
-        "latest_release": null
+        "latest_release": "v0.6.0"
       },
       "alerts": [],
       "overall": 3.5
@@ -1926,10 +1962,10 @@
         "https://github.com/gsd-build/get-shit-done"
       ],
       "live": {
-        "stars": 10726,
-        "pushed_at": "2026-10-21",
+        "stars": 11951,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v1.18.0"
+        "latest_release": "v1.24.0"
       },
       "alerts": [],
       "overall": 3.5
@@ -1999,10 +2035,10 @@
         "https://github.com/musistudio/claude-code-router"
       ],
       "live": {
-        "stars": 37773,
-        "pushed_at": "2026-10-10",
+        "stars": 38426,
+        "pushed_at": "2026-11-21",
         "archived": false,
-        "latest_release": "v3.1.3"
+        "latest_release": "v3.1.6"
       },
       "alerts": [
         {
@@ -2062,7 +2098,7 @@
         "https://github.com/anthropics/claude-code-security-review"
       ],
       "live": {
-        "stars": 6464,
+        "stars": 7217,
         "pushed_at": "2026-02-11",
         "archived": false,
         "latest_release": null
@@ -2153,8 +2189,8 @@
         "https://github.com/oraios/serena/security/advisories"
       ],
       "live": {
-        "stars": 30520,
-        "pushed_at": "2026-10-20",
+        "stars": 31854,
+        "pushed_at": "2026-11-27",
         "archived": false,
         "latest_release": "v2.1.0"
       },
@@ -2272,7 +2308,12 @@
         "https://wavect.io/blog/strix-ai-pentesting-pilot-guide-2026/",
         "https://rohitraj.tech/en/notes/strix-ai-penetration-testing-agent-guide-2026"
       ],
-      "live": null,
+      "live": {
+        "stars": 78410,
+        "pushed_at": "2026-11-30",
+        "archived": false,
+        "latest_release": "v1.8.0"
+      },
       "alerts": [],
       "overall": 3.3
     },
@@ -2329,10 +2370,10 @@
         "https://github.com/SuperClaude-Org/SuperClaude_Framework"
       ],
       "live": {
-        "stars": 23907,
-        "pushed_at": "2026-09-27",
+        "stars": 23971,
+        "pushed_at": "2026-11-27",
         "archived": false,
-        "latest_release": "v4.3.0"
+        "latest_release": "v4.3.1"
       },
       "alerts": [],
       "overall": 3.3
@@ -2386,10 +2427,10 @@
         "https://skillselion.com/guides/task-observer-skill-claude-code-guide"
       ],
       "live": {
-        "stars": 3470,
-        "pushed_at": "2026-10-16",
+        "stars": 4072,
+        "pushed_at": "2026-11-27",
         "archived": false,
-        "latest_release": "v3.7.0"
+        "latest_release": "v3.13.0"
       },
       "alerts": [],
       "overall": 3.3
@@ -2452,7 +2493,7 @@
         "https://21st.dev/mcp"
       ],
       "live": {
-        "stars": 6154,
+        "stars": 6702,
         "pushed_at": "2026-09-09",
         "archived": false,
         "latest_release": "v0.2.3"
@@ -2510,8 +2551,8 @@
         "https://github.com/winfunc/opcode"
       ],
       "live": {
-        "stars": 22417,
-        "pushed_at": "2026-09-18",
+        "stars": 22475,
+        "pushed_at": "2026-11-06",
         "archived": false,
         "latest_release": "v0.2.0"
       },
@@ -2560,7 +2601,28 @@
         "red_flags": [
           "Sunsetting - security fixes may stop."
         ],
-        "advisories": []
+        "advisories": [
+          {
+            "id": "GHSA-6x2m-grfc-8m6f",
+            "severity": "high",
+            "summary": "Local API: DNS rebinding lets a web page run commands on the machine",
+            "affected": "<= 0.1.46",
+            "patched": "0.1.47",
+            "published": "2026-11-29",
+            "url": "https://github.com/BloopAI/vibe-kanban/security/advisories/GHSA-6x2m-grfc-8m6f",
+            "auto": true
+          },
+          {
+            "id": "GHSA-rrhv-24wq-6q5j",
+            "severity": "high",
+            "summary": "Relay: unsigned relayed requests could manage paired devices and proxy to other paired hosts",
+            "affected": ">= 0.1.20, <= 0.1.46",
+            "patched": "0.1.47",
+            "published": "2026-11-29",
+            "url": "https://github.com/BloopAI/vibe-kanban/security/advisories/GHSA-rrhv-24wq-6q5j",
+            "auto": true
+          }
+        ]
       },
       "overlaps": [
         "claude-squad",
@@ -2571,12 +2633,23 @@
         "https://github.com/BloopAI/vibe-kanban"
       ],
       "live": {
-        "stars": 28413,
-        "pushed_at": "2026-09-19",
+        "stars": 28863,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v0.1.44-20260424091429"
+        "latest_release": "v0.1.47.1795936102"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "advisory": "GHSA-6x2m-grfc-8m6f",
+          "severity": "high",
+          "level": "update-required"
+        },
+        {
+          "advisory": "GHSA-rrhv-24wq-6q5j",
+          "severity": "high",
+          "level": "update-required"
+        }
+      ],
       "overall": 3
     },
     {
@@ -2656,10 +2729,10 @@
         "https://www.augmentcode.com/learn/claude-mem-persistent-memory-claude-code"
       ],
       "live": {
-        "stars": 101983,
-        "pushed_at": "2026-10-21",
+        "stars": 120862,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v15.0.1"
+        "latest_release": "v17.1.1"
       },
       "alerts": [],
       "overall": 2.8
@@ -2717,6 +2790,16 @@
             "patched": "0.35.0",
             "published": "2026-10-02",
             "url": "https://github.com/advisories/GHSA-h46j-26q3-rggf"
+          },
+          {
+            "id": "GHSA-8g49-pg6g-xgrf",
+            "severity": "moderate",
+            "summary": "headroom MCP Server vulnerable to arbitrary file read in headroom_read tool",
+            "affected": ">= 0.5.20, < 0.43.0",
+            "patched": "0.43.0",
+            "published": "2026-11-09",
+            "url": "https://github.com/headroomlabs-ai/headroom/security/advisories/GHSA-8g49-pg6g-xgrf",
+            "auto": true
           }
         ]
       },
@@ -2734,10 +2817,10 @@
         "https://silenceper.com/en/article/2026-06-14-headroom-ai-agent-context-compression/"
       ],
       "live": {
-        "stars": 76819,
-        "pushed_at": "2026-10-21",
+        "stars": 81200,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v0.41.0"
+        "latest_release": "v0.45.0"
       },
       "alerts": [
         {
@@ -2797,6 +2880,16 @@
         ],
         "advisories": [
           {
+            "id": "GHSA-5pxg-x8g8-fw4j",
+            "severity": "critical",
+            "summary": "browser_open passes caller-supplied Chromium launch flags, allowing command execution",
+            "affected": "<= 3.71.3",
+            "patched": "3.71.4",
+            "published": "2026-11-05",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-5pxg-x8g8-fw4j",
+            "auto": true
+          },
+          {
             "id": "GHSA-c4hm-4h84-2cf3",
             "cve": "CVE-2026-59726",
             "severity": "critical",
@@ -2804,6 +2897,116 @@
             "affected": "< 3.16.3",
             "patched": "3.16.3",
             "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-c4hm-4h84-2cf3"
+          },
+          {
+            "id": "GHSA-6rwv-52g2-vx7j",
+            "severity": "high",
+            "summary": "Prototype pollution through \"__proto__\" ids in the agent, task and terminal stores",
+            "affected": "<= 3.71.3",
+            "patched": "3.71.4",
+            "published": "2026-11-05",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-6rwv-52g2-vx7j",
+            "auto": true
+          },
+          {
+            "id": "GHSA-8jjw-xqg5-7pvx",
+            "severity": "high",
+            "summary": "ruvocal mcp-bridge: a web page can drive the bridge on loopback when no token is set (CORS * and DNS rebinding)",
+            "affected": "<= 3.71.3",
+            "patched": "3.71.4",
+            "published": "2026-11-05",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-8jjw-xqg5-7pvx",
+            "auto": true
+          },
+          {
+            "id": "GHSA-hgp6-gm2j-hx55",
+            "severity": "high",
+            "summary": "ruvocal: SSRF through user-supplied MCP server URLs",
+            "affected": "<= 3.71.3",
+            "patched": "3.71.4",
+            "published": "2026-11-05",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-hgp6-gm2j-hx55",
+            "auto": true
+          },
+          {
+            "id": "GHSA-vqpp-qh58-2p7h",
+            "severity": "high",
+            "summary": "memory_export writes to an arbitrary path and memory_import reads one",
+            "affected": "<= 3.71.3",
+            "patched": "3.71.4",
+            "published": "2026-11-05",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-vqpp-qh58-2p7h",
+            "auto": true
+          },
+          {
+            "id": "GHSA-824f-vf3p-849w",
+            "severity": "moderate",
+            "summary": "metaharness MCP tools read and write arbitrary file paths supplied by the caller",
+            "affected": ">= 3.13.0, < 3.80.3",
+            "patched": "3.80.3",
+            "published": "2026-11-23",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-824f-vf3p-849w",
+            "auto": true
+          },
+          {
+            "id": "GHSA-ccc6-8rp2-chc3",
+            "severity": "moderate",
+            "summary": "Browser and memory MCP tools resolve their `npx` fallback from the opened repository",
+            "affected": ">= 3.6.6, < 3.80.3",
+            "patched": "3.80.3",
+            "published": "2026-11-23",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-ccc6-8rp2-chc3",
+            "auto": true
+          },
+          {
+            "id": "GHSA-hmmg-9p82-2m6q",
+            "severity": "moderate",
+            "summary": "x.ruv.io gateway: client-supplied X-Forwarded-For bypasses every per-IP limit",
+            "affected": "<= 0.9.1",
+            "patched": "0.9.2",
+            "published": "2026-11-05",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-hmmg-9p82-2m6q",
+            "auto": true
+          },
+          {
+            "id": "GHSA-jwwq-crgq-c4c7",
+            "severity": "moderate",
+            "summary": "Federation BBS: a pinned peer can forge the origin of an envelope",
+            "affected": "<= 3.71.3",
+            "patched": "3.71.4",
+            "published": "2026-11-05",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-jwwq-crgq-c4c7",
+            "auto": true
+          },
+          {
+            "id": "GHSA-rx87-v2fr-76xf",
+            "severity": "moderate",
+            "summary": "Repository-controlled files are injected into the model's context as the user's own memory or learned patterns",
+            "affected": "<= 3.71.3",
+            "patched": "3.71.4",
+            "published": "2026-11-05",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-rx87-v2fr-76xf",
+            "auto": true
+          },
+          {
+            "id": "GHSA-v68m-49gm-5hgw",
+            "severity": "moderate",
+            "summary": "Startup update check executes code from node_modules in the current working directory",
+            "affected": ">= 3.0.0-alpha.83, < 3.80.1",
+            "patched": "3.80.1",
+            "published": "2026-11-23",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-v68m-49gm-5hgw",
+            "auto": true
+          },
+          {
+            "id": "GHSA-6m52-2492-94jj",
+            "severity": "low",
+            "summary": "`daemon stop` signals whatever PID the repository’s `.claude-flow/daemon.pid` names",
+            "affected": ">= 3.5.0, < 3.80.3",
+            "patched": "3.80.3",
+            "published": "2026-11-23",
+            "url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-6m52-2492-94jj",
+            "auto": true
           }
         ]
       },
@@ -2814,15 +3017,40 @@
         "https://github.com/ruvnet/ruflo/security/advisories/GHSA-c4hm-4h84-2cf3"
       ],
       "live": {
-        "stars": 77918,
-        "pushed_at": "2026-10-21",
+        "stars": 82698,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v3.59.4"
+        "latest_release": "v3.80.12"
       },
       "alerts": [
         {
+          "advisory": "GHSA-5pxg-x8g8-fw4j",
+          "severity": "critical",
+          "level": "update-required"
+        },
+        {
           "advisory": "GHSA-c4hm-4h84-2cf3",
           "severity": "critical",
+          "level": "update-required"
+        },
+        {
+          "advisory": "GHSA-6rwv-52g2-vx7j",
+          "severity": "high",
+          "level": "update-required"
+        },
+        {
+          "advisory": "GHSA-8jjw-xqg5-7pvx",
+          "severity": "high",
+          "level": "update-required"
+        },
+        {
+          "advisory": "GHSA-hgp6-gm2j-hx55",
+          "severity": "high",
+          "level": "update-required"
+        },
+        {
+          "advisory": "GHSA-vqpp-qh58-2p7h",
+          "severity": "high",
           "level": "update-required"
         }
       ],
@@ -2896,10 +3124,10 @@
         "https://levelup.gitconnected.com/the-ai-tool-that-promises-1-6-billion-free-claude-tokens-and-why-you-shouldnt-touch-it-a63c687f7d91"
       ],
       "live": {
-        "stars": 79026,
-        "pushed_at": "2026-10-21",
+        "stars": 91458,
+        "pushed_at": "2026-11-30",
         "archived": false,
-        "latest_release": "v3.8.52"
+        "latest_release": "v3.8.54"
       },
       "alerts": [
         {
