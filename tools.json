@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://github.com/MPoulhazan/awesome-vetted-claude-code",
-  "count": 42,
+  "count": 46,
   "tools": [
     {
       "id": "shadcn-ui",
@@ -307,6 +307,85 @@
         "archived": false,
         "latest_release": "@upstash/context7-mcp@4.4.4"
       },
+      "alerts": [],
+      "overall": 4.5
+    },
+    {
+      "id": "gsap-skills",
+      "name": "GSAP Skills",
+      "repo": "greensock/gsap-skills",
+      "homepage": "https://gsap.com",
+      "category": "skill",
+      "tags": [
+        "animation",
+        "gsap",
+        "scrolltrigger",
+        "react",
+        "official"
+      ],
+      "summary": "Official GSAP agent skills - core API, timelines, ScrollTrigger, plugins, React/Vue/Svelte and performance, as plain SKILL.md files.",
+      "problem": "Agents still write outdated GSAP (Club tokens, private registry, no cleanup in React). These eight skills teach the current API and patterns.",
+      "install": {
+        "scope": "project",
+        "commands": [
+          "npx skills add https://github.com/greensock/gsap-skills",
+          "/plugin marketplace add greensock/gsap-skills"
+        ],
+        "notes": "Install it only in projects that actually use GSAP. Eight skills, so expect some trigger overlap between them."
+      },
+      "detect": {
+        "plugins": [
+          "gsap-skills@gsap-skills"
+        ],
+        "skills": [
+          "gsap-core",
+          "gsap-timeline",
+          "gsap-scrolltrigger",
+          "gsap-plugins",
+          "gsap-react",
+          "gsap-frameworks",
+          "gsap-utils",
+          "gsap-performance"
+        ]
+      },
+      "license": "MIT",
+      "license_notes": "The skills are MIT. The gsap library they recommend is free (all plugins included since the Webflow acquisition) but under GreenSock's own no-charge license, not an OSI license.",
+      "maintainer": "official",
+      "verdict": "adopt",
+      "verdict_reason": "Official, instruction-only, no scripts. The default if a project animates with GSAP.",
+      "scores": {
+        "usefulness": 4,
+        "security": 5,
+        "maturity": 4,
+        "cost": 5
+      },
+      "security": {
+        "runs_code": false,
+        "hooks": false,
+        "network": "none",
+        "background_process": false,
+        "data_leaves_machine": "Nothing.",
+        "notes": "Markdown skills plus framework examples under examples/; no scripts in the skills. The gsap library itself had one old advisory (CVE-2020-28478, prototype pollution, fixed in 3.6.0), irrelevant for current versions.",
+        "advisories": []
+      },
+      "overlaps": [
+        "motion",
+        "anime-js"
+      ],
+      "claims": [
+        {
+          "claim": "gsap-core scored 19/20 on Tessl's skill review; gsap-plugins passed its Snyk scan.",
+          "independent": true,
+          "source": "https://tessl.io/registry/skills/github/greensock/gsap-skills/gsap-core/review"
+        }
+      ],
+      "last_reviewed": "2026-12-09",
+      "sources": [
+        "https://github.com/greensock/gsap-skills",
+        "https://tessl.io/registry/skills/github/greensock/gsap-skills/gsap-core/review",
+        "https://github.com/advisories/GHSA-6g8v-hpgw-h2v7"
+      ],
+      "live": null,
       "alerts": [],
       "overall": 4.5
     },
@@ -1022,6 +1101,78 @@
       "overall": 4
     },
     {
+      "id": "astryx",
+      "name": "Astryx",
+      "repo": "meta/astryx",
+      "homepage": "https://astryx.atmeta.com",
+      "category": "ui-library",
+      "tags": [
+        "react",
+        "design-system",
+        "stylex",
+        "cli",
+        "agent-ready"
+      ],
+      "summary": "Meta's open-source React design system (150+ components, themes, templates) with a CLI and skill built for coding agents.",
+      "problem": "Agents build UI from scratch and drift. Astryx gives them one command (astryx build, component, docs) to pick a template and read real props.",
+      "install": {
+        "scope": "dependency",
+        "commands": [
+          "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
+          "npm install -D @astryxdesign/cli",
+          "npx @astryxdesign/cli init",
+          "/plugin marketplace add meta/astryx"
+        ],
+        "notes": "The plugin only tells the agent to use the astryx command. A global CLI install (npm i -g @astryxdesign/cli) makes every agent on the machine reach for Astryx. Still 0.x and in public beta; charts are canary-only."
+      },
+      "detect": {
+        "plugins": [
+          "astryx@astryx"
+        ],
+        "skills": [
+          "astryx",
+          "astryx-project"
+        ],
+        "npm": [
+          "@astryxdesign/core",
+          "@astryxdesign/cli"
+        ]
+      },
+      "license": "MIT",
+      "maintainer": "company",
+      "verdict": "assess",
+      "verdict_reason": "Serious, well-tested and MIT, but pre-1.0 and opinionated (StyleX, its own prop names). Worth it for a new React app, not to retrofit an existing UI.",
+      "scores": {
+        "usefulness": 4,
+        "security": 4,
+        "maturity": 3,
+        "cost": 5
+      },
+      "security": {
+        "runs_code": true,
+        "hooks": false,
+        "network": "none",
+        "background_process": false,
+        "data_leaves_machine": "Nothing reported. The CLI says it tells you when a newer version is out, which implies a registry check.",
+        "notes": "Front-end library plus a local CLI. astryx init writes agent docs into the project (AGENTS.md / CLAUDE.md block, an astryx-project skill). The skill tells the agent to run npm i -g if the command is missing, so expect that prompt.",
+        "advisories": []
+      },
+      "overlaps": [
+        "shadcn-ui",
+        "magic-ui",
+        "hallmark"
+      ],
+      "last_reviewed": "2026-12-09",
+      "sources": [
+        "https://github.com/meta/astryx",
+        "https://www.npmjs.com/package/@astryxdesign/cli",
+        "https://infoq.com/news/2026/09/meta-astryx-design-system"
+      ],
+      "live": null,
+      "alerts": [],
+      "overall": 4
+    },
+    {
       "id": "claude-squad",
       "name": "Claude Squad",
       "repo": "smtg-ai/claude-squad",
@@ -1160,6 +1311,69 @@
           "level": "update-required"
         }
       ],
+      "overall": 4
+    },
+    {
+      "id": "unslop",
+      "name": "unslop (UI)",
+      "repo": "heydamir/unslop",
+      "category": "skill",
+      "tags": [
+        "design",
+        "anti-ai-slop",
+        "redesign",
+        "ui-review"
+      ],
+      "summary": "Skill that finds what makes a vibecoded UI look AI-generated and fixes the screen pass by pass, with its own token and effect references.",
+      "problem": "Generated screens share the same gradients, cards and eyebrows. /unslop audits an existing page and redesigns it so it has a character of its own.",
+      "install": {
+        "scope": "user",
+        "commands": [
+          "claude plugin marketplace add heydamir/unslop",
+          "claude plugin install unslop@heydamir"
+        ],
+        "notes": "Many unrelated \"unslop\" skills exist (writing, code review); check the author is heydamir. Snapshots and story videos need Playwright with Chromium, and FFmpeg for video."
+      },
+      "detect": {
+        "plugins": [
+          "unslop@heydamir"
+        ],
+        "skills": [
+          "unslop"
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "license_notes": "A content licence, not a code licence. Commercial use is fine, but you must credit the author and link the repository.",
+      "maintainer": "individual",
+      "verdict": "trial",
+      "verdict_reason": "Strong on redesigning an existing screen, light footprint. Young, one main author, CC BY licence.",
+      "scores": {
+        "usefulness": 4,
+        "security": 4,
+        "maturity": 3,
+        "cost": 5
+      },
+      "security": {
+        "runs_code": true,
+        "hooks": false,
+        "network": "third-party",
+        "background_process": false,
+        "data_leaves_machine": "Nothing by itself. snapshot.mjs loads the URL you give it and fetches that page's stylesheets.",
+        "notes": "Three optional Node scripts. snapshot.mjs saves a page (local file or URL) through Playwright; story.mjs serves frames on a 127.0.0.1 port while it records, then encodes with FFmpeg. No hooks, no install script, no telemetry.",
+        "advisories": []
+      },
+      "overlaps": [
+        "hallmark",
+        "anthropic-skills"
+      ],
+      "last_reviewed": "2026-12-09",
+      "sources": [
+        "https://github.com/heydamir/unslop",
+        "https://awesomeclaude.ai/unslop",
+        "https://osrepos.com/repo/heydamir-unslop"
+      ],
+      "live": null,
+      "alerts": [],
       "overall": 4
     },
     {
@@ -1396,6 +1610,74 @@
         "archived": false,
         "latest_release": "v2.2.32"
       },
+      "alerts": [],
+      "overall": 3.8
+    },
+    {
+      "id": "hallmark",
+      "name": "Hallmark",
+      "repo": "Nutlope/hallmark",
+      "homepage": "https://www.usehallmark.com",
+      "category": "skill",
+      "tags": [
+        "design",
+        "anti-ai-slop",
+        "landing-page",
+        "themes",
+        "linter"
+      ],
+      "summary": "Anti-AI-slop design skill for new pages - 50+ themes, 21 page structures, a slop linter and a rotation so builds don't converge.",
+      "problem": "Every model ships the same landing page. Hallmark asks for real material, deals a theme and layout, and checks the result against a floor of banned defaults.",
+      "install": {
+        "scope": "user",
+        "commands": [
+          "npx skills add nutlope/hallmark -g",
+          "/plugin marketplace add nutlope/hallmark",
+          "/plugin install hallmark@hallmark"
+        ],
+        "notes": "Node 18+. Browser checks and screenshots need puppeteer-core and Chrome. install-hook.mjs is optional and adds a PostToolUse hook to settings.json; skip it unless you want the lint on every edit."
+      },
+      "detect": {
+        "plugins": [
+          "hallmark@hallmark"
+        ],
+        "skills": [
+          "hallmark"
+        ]
+      },
+      "license": "MIT",
+      "maintainer": "company",
+      "verdict": "trial",
+      "verdict_reason": "The most complete design skill of its kind and clean code. Big context cost; use it for new pages, not on every UI task.",
+      "scores": {
+        "usefulness": 4,
+        "security": 4,
+        "maturity": 3,
+        "cost": 4
+      },
+      "security": {
+        "runs_code": true,
+        "hooks": false,
+        "network": "third-party",
+        "background_process": false,
+        "data_leaves_machine": "Only if TOGETHER_API_KEY is set, image prompts go to api.together.xyz. Library photos are referenced from Wikimedia Commons. Without the key, nothing is sent.",
+        "notes": "Node scripts for linting (sloplint), theme rotation (writes .hallmark/log.json), screenshots via local headless Chrome, and opt-in image generation. The optional install-hook.mjs edits ~/.claude/settings.json (atomic write, removable) to run the linter after each edit with a 10 s timeout.",
+        "red_flags": [
+          "Made by Together AI and nudges toward its paid image API; opt-in only."
+        ],
+        "advisories": []
+      },
+      "overlaps": [
+        "unslop",
+        "anthropic-skills",
+        "astryx"
+      ],
+      "last_reviewed": "2026-12-09",
+      "sources": [
+        "https://github.com/Nutlope/hallmark",
+        "https://www.usehallmark.com"
+      ],
+      "live": null,
       "alerts": [],
       "overall": 3.8
     },

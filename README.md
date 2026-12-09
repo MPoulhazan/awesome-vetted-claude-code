@@ -2,7 +2,7 @@
 
 > A security-first catalog of Claude Code plugins, skills, MCP servers and the tools people hype on social media - each one read, rated and checked for CVEs.
 
-**42 tools** · machine-readable as [`tools.json`](tools.json) · advisories refreshed weekly
+**46 tools** · machine-readable as [`tools.json`](tools.json) · advisories refreshed weekly
 
 Community-maintained. Not affiliated with or endorsed by Anthropic.
 
@@ -54,9 +54,12 @@ Sorted by overall score. Click a tool for the full review: permissions, what lea
 
 | Tool | Verdict | Overall | Security | Stars | What it does |
 |---|---|---|---|---|---|
+| [GSAP Skills](catalog/gsap-skills.md) | 🟢 Adopt | **4.5** | 5/5 | – | Official GSAP agent skills - core API, timelines, ScrollTrigger, plugins, React/Vue/Svelte and performance, as plain SKILL.md files. |
 | [Anthropic Skills](catalog/anthropic-skills.md) | 🟢 Adopt | **4.2** | 4/5 | 182.5k | Anthropic's public skills - Word, PDF, PowerPoint and Excel handling, frontend design, skill-creator and more. |
 | [Agent Skills (Addy Osmani)](catalog/agent-skills.md) | 🔵 Trial | **4** | 4/5 | 109.0k | About 25 engineering-discipline skills and /spec, /plan, /build, /test, /review, /ship commands. |
+| [unslop (UI)](catalog/unslop.md) | 🔵 Trial | **4** | 4/5 | – | Skill that finds what makes a vibecoded UI look AI-generated and fixes the screen pass by pass, with its own token and effect references. |
 | [BMad Method](catalog/bmad-method.md) | 🔵 Trial | **3.8** | 4/5 | 54.4k | Agile, AI-driven delivery method - analyst, PM, architect and dev agents producing briefs, PRDs, architecture and stories. |
+| [Hallmark](catalog/hallmark.md) | 🔵 Trial | **3.8** | 4/5 | – | Anti-AI-slop design skill for new pages - 50+ themes, 21 page structures, a slop linter and a rotation so builds don't converge. |
 | [brag](catalog/brag.md) | 🔵 Trial | **3.5** | 4/5 | 17.2k | Skill that turns the project you just built into a short launch video with music, motion and share copy. |
 | [task-observer](catalog/task-observer.md) | 🟡 Assess | **3.3** | 4/5 | 3.5k | Meta-skill that watches your sessions and logs what should become a new skill or a skill fix, for your review. |
 
@@ -110,6 +113,7 @@ Sorted by overall score. Click a tool for the full review: permissions, what lea
 | [Magic UI](catalog/magic-ui.md) | 🟢 Adopt | **4.5** | 5/5 | 22.8k | Free, open-source animated components and effects for React, Tailwind and Motion, installed through the shadcn CLI. |
 | [Kokonut UI](catalog/kokonut-ui.md) | 🔵 Trial | **4.3** | 5/5 | 2.2k | Polished React components built on Tailwind, shadcn/ui and Motion, copied into your project. |
 | [React Bits](catalog/react-bits.md) | 🟢 Adopt | **4.3** | 5/5 | 49.8k | Large library of animated, interactive React components - text effects, backgrounds, cursors. |
+| [Astryx](catalog/astryx.md) | 🟡 Assess | **4** | 4/5 | – | Meta's open-source React design system (150+ components, themes, templates) with a CLI and skill built for coding agents. |
 | [Bklit UI](catalog/bklit-ui.md) | 🟡 Assess | **3.8** | 5/5 | 1.8k | Open-source shadcn-style chart and utility components, plus a shadcn skill for agents. |
 
 ### Animation libraries

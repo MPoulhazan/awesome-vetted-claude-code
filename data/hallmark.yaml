@@ -1,0 +1,42 @@
+id: hallmark
+name: Hallmark
+repo: Nutlope/hallmark
+homepage: https://www.usehallmark.com
+category: skill
+tags: [design, anti-ai-slop, landing-page, themes, linter]
+summary: Anti-AI-slop design skill for new pages - 50+ themes, 21 page structures, a slop linter and a rotation so builds don't converge.
+problem: Every model ships the same landing page. Hallmark asks for real material, deals a theme and layout, and checks the result against a floor of banned defaults.
+install:
+  scope: user
+  commands:
+    - npx skills add nutlope/hallmark -g
+    - /plugin marketplace add nutlope/hallmark
+    - /plugin install hallmark@hallmark
+  notes: Node 18+. Browser checks and screenshots need puppeteer-core and Chrome. install-hook.mjs is optional and adds a PostToolUse hook to settings.json; skip it unless you want the lint on every edit.
+detect:
+  plugins: [hallmark@hallmark]
+  skills: [hallmark]
+license: MIT
+maintainer: company
+verdict: trial
+verdict_reason: The most complete design skill of its kind and clean code. Big context cost; use it for new pages, not on every UI task.
+scores:
+  usefulness: 4
+  security: 4
+  maturity: 3
+  cost: 4
+security:
+  runs_code: true
+  hooks: false
+  network: third-party
+  background_process: false
+  data_leaves_machine: Only if TOGETHER_API_KEY is set, image prompts go to api.together.xyz. Library photos are referenced from Wikimedia Commons. Without the key, nothing is sent.
+  notes: Node scripts for linting (sloplint), theme rotation (writes .hallmark/log.json), screenshots via local headless Chrome, and opt-in image generation. The optional install-hook.mjs edits ~/.claude/settings.json (atomic write, removable) to run the linter after each edit with a 10 s timeout.
+  red_flags:
+    - Made by Together AI and nudges toward its paid image API; opt-in only.
+  advisories: []
+overlaps: [unslop, anthropic-skills, astryx]
+last_reviewed: "2026-12-09"
+sources:
+  - https://github.com/Nutlope/hallmark
+  - https://www.usehallmark.com

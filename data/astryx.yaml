@@ -1,0 +1,43 @@
+id: astryx
+name: Astryx
+repo: meta/astryx
+homepage: https://astryx.atmeta.com
+category: ui-library
+tags: [react, design-system, stylex, cli, agent-ready]
+summary: Meta's open-source React design system (150+ components, themes, templates) with a CLI and skill built for coding agents.
+problem: Agents build UI from scratch and drift. Astryx gives them one command (astryx build, component, docs) to pick a template and read real props.
+install:
+  scope: dependency
+  commands:
+    - npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex
+    - npm install -D @astryxdesign/cli
+    - npx @astryxdesign/cli init
+    - /plugin marketplace add meta/astryx
+  notes: The plugin only tells the agent to use the astryx command. A global CLI install (npm i -g @astryxdesign/cli) makes every agent on the machine reach for Astryx. Still 0.x and in public beta; charts are canary-only.
+detect:
+  plugins: [astryx@astryx]
+  skills: [astryx, astryx-project]
+  npm: ["@astryxdesign/core", "@astryxdesign/cli"]
+license: MIT
+maintainer: company
+verdict: assess
+verdict_reason: Serious, well-tested and MIT, but pre-1.0 and opinionated (StyleX, its own prop names). Worth it for a new React app, not to retrofit an existing UI.
+scores:
+  usefulness: 4
+  security: 4
+  maturity: 3
+  cost: 5
+security:
+  runs_code: true
+  hooks: false
+  network: none
+  background_process: false
+  data_leaves_machine: Nothing reported. The CLI says it tells you when a newer version is out, which implies a registry check.
+  notes: Front-end library plus a local CLI. astryx init writes agent docs into the project (AGENTS.md / CLAUDE.md block, an astryx-project skill). The skill tells the agent to run npm i -g if the command is missing, so expect that prompt.
+  advisories: []
+overlaps: [shadcn-ui, magic-ui, hallmark]
+last_reviewed: "2026-12-09"
+sources:
+  - https://github.com/meta/astryx
+  - https://www.npmjs.com/package/@astryxdesign/cli
+  - https://infoq.com/news/2026/09/meta-astryx-design-system
