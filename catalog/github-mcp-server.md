@@ -51,7 +51,7 @@ Use a fine-grained token limited to the repos you need, and restrict toolsets or
 - **Category:** MCP servers
 - **License:** MIT
 - **Maintainer:** official
-- **Stars:** 33.8k · last push 2026-10-19 · latest release v2.0.2
+- **Stars:** 35.5k · last push 2026-12-21 · latest release v2.4.1
 - **Tags:** github, issues, pull-requests
 - **Last reviewed:** 2026-10-21
 

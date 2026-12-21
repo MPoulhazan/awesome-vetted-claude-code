@@ -46,7 +46,7 @@ Many unrelated "unslop" skills exist (writing, code review); check the author is
 - **Category:** Skills
 - **License:** CC-BY-4.0 - A content licence, not a code licence. Commercial use is fine, but you must credit the author and link the repository.
 - **Maintainer:** individual
-- **Stars:** –
+- **Stars:** 32.5k · last push 2026-12-18
 - **Overlaps with:** hallmark, anthropic-skills - pick one
 - **Tags:** design, anti-ai-slop, redesign, ui-review
 - **Last reviewed:** 2026-12-09

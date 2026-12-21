@@ -48,7 +48,7 @@ The plugin only tells the agent to use the astryx command. A global CLI install 
 - **Category:** UI libraries
 - **License:** MIT
 - **Maintainer:** company
-- **Stars:** –
+- **Stars:** 36.9k · last push 2026-12-21 · latest release v0.7.31
 - **Overlaps with:** shadcn-ui, magic-ui, hallmark - pick one
 - **Tags:** react, design-system, stylex, cli, agent-ready
 - **Last reviewed:** 2026-12-09

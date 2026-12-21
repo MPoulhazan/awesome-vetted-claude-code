@@ -51,7 +51,7 @@ Node 18+. Browser checks and screenshots need puppeteer-core and Chrome. install
 - **Category:** Skills
 - **License:** MIT
 - **Maintainer:** company
-- **Stars:** –
+- **Stars:** 71.8k · last push 2026-11-11
 - **Overlaps with:** unslop, anthropic-skills, astryx - pick one
 - **Tags:** design, anti-ai-slop, landing-page, themes, linter
 - **Last reviewed:** 2026-12-09
