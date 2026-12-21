@@ -45,7 +45,7 @@ Lets you pick CLI + skill mode (no MCP) or MCP mode. A free API key raises rate 
 - **Category:** MCP servers
 - **License:** MIT
 - **Maintainer:** company
-- **Stars:** 63.4k · last push 2026-10-20 · latest release @upstash/context7-mcp@4.4.4
+- **Stars:** 66.8k · last push 2026-12-21 · latest release @upstash/context7-mcp@4.9.15
 - **Tags:** documentation, libraries, up-to-date
 - **Last reviewed:** 2026-10-21
 

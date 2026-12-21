@@ -52,7 +52,7 @@ Install it only in projects that actually use GSAP. Eight skills, so expect some
 - **Category:** Skills
 - **License:** MIT - The skills are MIT. The gsap library they recommend is free (all plugins included since the Webflow acquisition) but under GreenSock's own no-charge license, not an OSI license.
 - **Maintainer:** official
-- **Stars:** –
+- **Stars:** 20.3k · last push 2026-07-29
 - **Overlaps with:** motion, anime-js - pick one
 - **Tags:** animation, gsap, scrolltrigger, react, official
 - **Last reviewed:** 2026-12-09
